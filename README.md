@@ -7,6 +7,14 @@ Remote MCP server for game audio. Connect your AI coding agent (Claude Code, Cur
 - Audition and decide in the Sound Decision Console
 - Audio files and auto-generated CREDITS.md written into your repo
 
+## Why Sauravel
+
+- **100,000+ curated SFX** across every category, annotated and post-processed (loudness-normalized, loop-ready, dry/wet reverb variants)
+- **Fine-tuned AI SFX model** post-trained on 10,000+ quality game sound effects, with prompt structures refined over hundreds of experiments per sound category
+- **All-in-one**: SFX, ambience, and game music in one subscription — no need to stack separate AI audio tools
+- **One-click install**: audio files and auto-generated CREDITS.md written straight into your repo
+- **Audition console**: compare candidates and variants by ear, keep creative control over every sound
+
 ## Connect
 
 Endpoint: https://api.sauravel.com/mcp (Streamable HTTP, OAuth 2.1, no API key needed)
