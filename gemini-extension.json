@@ -1,0 +1,11 @@
+{
+  "name": "sauravel",
+  "version": "1.0.0",
+  "description": "Game audio for AI coding workflows: 100,000+ CC0/CC-BY sound effects, AI SFX and game-music generation, a sound-shaping console for approving picks, and confirmed files auto-installed into your repo with CREDITS.md. Free tier available; plans $0-$50/month.",
+  "mcpServers": {
+    "sauravel": {
+      "httpUrl": "https://api.sauravel.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
