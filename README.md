@@ -37,6 +37,14 @@ Cursor / VS Code: add to your MCP config:
 
 Then ask your agent: "Add sound effects and music to my game."
 
+## Agent skill
+
+Install the game-audio skill so your coding agent knows when and how to use Sauravel:
+
+    npx skills add sauravel/sauravel-mcp --skill game-audio
+
+The skill walks your agent through listing missing cues, searching the 100,000+ CC0/CC-BY catalog first, generating only the gaps, shaping picks in the sound-shaping console, and auto-installing confirmed SFX, ambience, and music into your repo with CREDITS.md. It uses the Sauravel remote MCP server (OAuth sign-in, no API key).
+
 ## Links
 
 - Website: https://sauravel.com
