@@ -1,5 +1,7 @@
 # Sauravel MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sauravel-sauravel-mcp-77dd23eb/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sauravel-sauravel-mcp-77dd23eb)
+
 Remote MCP server for game audio, built for vibe coding in Godot and Unity. Connect your AI coding agent (Claude Code, Cursor, VS Code, Codex, Antigravity) to Sauravel and add sound to your game without leaving your editor.
 
 - 100,000+ commercial-safe SFX (CC0 / CC-BY real recordings)
