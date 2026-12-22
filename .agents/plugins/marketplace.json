@@ -1,0 +1,1 @@
+{"interface":{"displayName":"Sauravel"},"name":"sauravel","plugins":[{"category":"Developer Tools","name":"sauravel","policy":{"authentication":"ON_INSTALL","installation":"AVAILABLE"},"source":{"path":"./plugins/sauravel","source":"local"}}]}
