@@ -1,19 +1,21 @@
 # Sauravel MCP
 
-Remote MCP server for game audio. Connect your AI coding agent (Claude Code, Cursor, VS Code, Codex, Antigravity) to Sauravel and add sound to your game without leaving your editor.
+Remote MCP server for game audio, built for vibe coding in Godot and Unity. Connect your AI coding agent (Claude Code, Cursor, VS Code, Codex, Antigravity) to Sauravel and add sound to your game without leaving your editor.
 
 - 100,000+ commercial-safe SFX (CC0 / CC-BY real recordings)
-- AI-generated SFX and game music
-- Audition and decide in the Sound Decision Console
-- Audio files and auto-generated CREDITS.md written into your repo
+- AI-generated SFX and ambience from a fine-tuned SA3 model
+- AI music powered by Lyria 4 (Plus plans and above)
+- Shape and compare candidates in the sound-shaping console
+- Audio files and auto-generated CREDITS.md auto-installed into your repo
+- Pricing: Free $0 · Go $8 · Plus $14 · Pro $23 · Max $50
 
 ## Why Sauravel
 
 - **100,000+ curated SFX** across every category, annotated and post-processed (loudness-normalized, loop-ready, dry/wet reverb variants)
-- **Fine-tuned AI SFX model** post-trained on 10,000+ quality game sound effects, with prompt structures refined over hundreds of experiments per sound category
+- **Fine-tuned SA3 AI SFX model** post-trained on 10,000+ quality game sound effects, with prompt structures refined over hundreds of experiments per sound category
 - **All-in-one**: SFX, ambience, and game music in one subscription — no need to stack separate AI audio tools
-- **One-click install**: audio files and auto-generated CREDITS.md written straight into your repo
-- **Audition console**: compare candidates and variants by ear, keep creative control over every sound
+- **Auto-installed into your repo**: audio files and auto-generated CREDITS.md written straight into your repo
+- **Sound-shaping console**: compare candidates and variants side by side and shape the final sound, keep creative control over every sound
 
 ## Connect
 
