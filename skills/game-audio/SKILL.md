@@ -1,6 +1,6 @@
 ---
 name: game-audio
-description: Add sound effects, music, or ambience to a game. Use when the user says their game has no sound, asks to add SFX, music, ambience, footsteps, or UI sounds to a game project, or needs commercially licensed game audio with credits handled. Uses the Sauravel remote MCP server.
+description: Complete game-audio SFX/ambience/music (voice roadmap) - add sound effects, music, or ambience to a game, with Stable Audio 3 fine-tuned on 10,000+ game SFX. Use when the user says their game has no sound, asks to add SFX, music, ambience, footsteps, or UI sounds to a game project, or needs commercially licensed game audio with credits handled. Uses the Sauravel remote MCP server.
 metadata:
   author: sauravel
   version: "1.0.0"
