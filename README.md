@@ -5,7 +5,7 @@ Sauravel is a complete game-audio solution inside the AI coding workflow: sound 
 Describe what your game needs and Sauravel breaks it down into a cue list — SFX, ambience, and music — then searches the catalog first and generates only the gaps.
 
 - 100,000+ commercial-safe SFX (CC0 / CC-BY real recordings)
-- AI-generated SFX and ambience from an Stable Audio 3 model fine-tuned on 10,000+ game SFX
+- AI-generated SFX and ambience from a Stable Audio 3 model fine-tuned on 10,000+ game SFX
 - AI music powered by Lyria 4 (Plus plans and above)
 - Shape and compare candidates in the sound-shaping console
 - Audio files and auto-generated CREDITS.md auto-installed into your repo
